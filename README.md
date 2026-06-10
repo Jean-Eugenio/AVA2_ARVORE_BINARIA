@@ -4,20 +4,20 @@ A aplicação funciona através de um menu interativo no terminal, permitindo ao
 
 A Árvore Binária de Busca organiza automaticamente os elementos inseridos seguindo a regra de que valores menores ficam à esquerda do nó raiz e valores maiores ficam à direita. Essa característica possibilita buscas mais eficientes em comparação com estruturas lineares, como vetores e listas.
 
-🚀 Funcionalidades
+Funcionalidades
 Inserção de elementos na árvore.
 Busca de valores armazenados.
 Exibição dos elementos em ordem crescente.
 Visualização da estrutura completa da árvore.
 Reinicialização da árvore.
 Liberação automática da memória utilizada.
-🛠 Tecnologias Utilizadas
+Tecnologias Utilizadas
 Linguagem C
 Biblioteca padrão stdio.h
 Biblioteca padrão stdlib.h
 Alocação dinâmica de memória com malloc() e free()
 Estruturas de dados do tipo Árvore Binária de Busca (BST)
-🧠 Conceitos Aplicados
+Conceitos Aplicados
 
 Durante o desenvolvimento deste projeto foram utilizados diversos conceitos importantes da programação e de estruturas de dados:
 
